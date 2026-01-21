@@ -1,0 +1,10 @@
+#car3{
+    display: flex;
+}
+body{
+margin: 100px;
+gap: 50px;
+}
+#happy{
+    border-radius: 2000px;
+    }

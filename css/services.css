@@ -1,0 +1,55 @@
+h1{
+    text-align: center;
+    font-size: 40px;
+    text-decoration: underline;
+}
+#shipping{
+    color: brown;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#paragraph1{
+    font-weight: 600;
+}
+
+
+.paragraph{
+  
+    font-style: italic;
+
+}
+#membership{
+    background-color: aqua;
+    margin: 60px;
+    padding: 40px;
+    border-radius: 40px;
+    color: rgb(153, 18, 18);
+}
+
+#membership:hover{
+    background-color: blueviolet;
+}
+#vip{
+    display: flex;
+    margin: 30px;
+    gap: 30px;
+}
+
+#vip img{
+
+border-radius: 1000px;
+
+}
+#main{
+    display: flex;
+}
+.div1{
+    background-color: blueviolet;
+    margin: 30px;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 8px 8px 8px red;
+}
+
+.div1:hover{
+    background-color: rgb(17, 69, 180);
+}
